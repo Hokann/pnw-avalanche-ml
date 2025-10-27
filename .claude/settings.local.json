@@ -1,7 +1,8 @@
 {
   "permissions": {
     "allow": [
-      "WebFetch(domain:nwac.us)"
+      "WebFetch(domain:nwac.us)",
+      "Bash(python3:*)"
     ],
     "deny": [],
     "ask": []
