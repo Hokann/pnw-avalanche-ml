@@ -5,6 +5,7 @@
       "Bash(python3:*)"
     ],
     "deny": [],
-    "ask": []
+    "ask": [],
+    "defaultMode": "acceptEdits"
   }
 }
