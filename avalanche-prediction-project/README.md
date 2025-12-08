@@ -4,7 +4,7 @@ Course project on machine learning methods for predicting avalanche danger level
 
 ## Tech Specifications
 
-**Python**: 3.6+ (f-strings required). Developed and tested on Python 3.9.18
+**Python**: 3.6+ (f-strings required). Developed and tested on Python 3.9.18.  
 **Dependencies**: 
 - pandas
 - numpy  
@@ -16,7 +16,7 @@ Course project on machine learning methods for predicting avalanche danger level
 
 ## How to Run
 
-Ensure you are in the root directory, avalanche-prediction-project/, when running the scripts
+Ensure you are in the root directory, avalanche-prediction-project/, when running the scripts.
 
 ### Option 1: Direct Evaluation (Recommended)
 
@@ -32,13 +32,13 @@ python plot_results.py
 ![Evaluation console output start](screenshots/evaluation_output_start.png)
 ![Evaluation consonle output end](screenshots/evaluation_output_end.png)
 
-![Plot_results.py output](screenshots/plots_console_output.png)
+![Plot_results.py output](screenshots/plot_console_output.png)
 
 Results saved to:
 - `results/model_evaluations_[timestamp].csv` - Performance metrics
 - `plots/` - ROC curves, confusion matrices, precision-recall curves, feature importance, per class recall histogram
 
-### Option 2: From Scratch (Full Pipeline), using raw data
+### Option 2: From scratch, starting from raw data
 
 The complete workflow from raw data to final results is the following:
 
@@ -63,7 +63,7 @@ python plot_results.py
 
 By default, `evaluate.py` uses **optimized mode** (already tuned parameters, found through experimentation and previous grid searches).
 
-To simulate full grid search, change line 152 in `evaluate.py`:
+To simulate full grid search, change line 121 in `evaluate.py`:
 ```python
 # Change from:
 features, mode='optimal'
@@ -77,7 +77,7 @@ features, mode='full'
 ## Expected Results
 
 - **Best Binary**: RF model with 80% CV score, 69% test accuracy, 75% dangerous recall
-- **Best Multiclass**: RF model with 49% macro recall
+- **Best Multiclass**: RF model with 44% macro recall
 
 ![Confusion matrices](plots/confusion_matrices.png)
 ![Precision-recall curves](plots/precision_recall_curves.png)
